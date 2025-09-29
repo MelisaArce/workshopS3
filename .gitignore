@@ -1,0 +1,50 @@
+# Archivos sensibles
+.env
+.env.*
+# Python
+__pycache__/
+*.pyc
+
+# Entornos virtuales
+venv/
+env/
+*.egg-info/
+
+# Datos locales / temporales
+*.csv
+*.parquet
+*.xlsx
+
+tmp/
+output/
+__pycache__/
+*.pyc
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+
+# VSCode
+.vscode/
+
+# Archivos temporales y binarios
+*.tar
+*.img
+*.pid
+*.bak
+*.swp
+
+# Pytest y testing
+.cache/
+.tox/
+pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Carpeta util (solo archivos temporales)
+util/*.log
+util/*.tmp
+util/__pycache__/
+utils/
